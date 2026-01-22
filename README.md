@@ -1,0 +1,2 @@
+# Yucatan-Clicker
+Proyecto LND
